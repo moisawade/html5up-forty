@@ -74,17 +74,17 @@ jobs:
         run: |
           echo "Hello deploy"
 
-      - name: Pull latest image
-        run: |
-          docker pull $DOCKER_REGISTRY/$IMAGE_NAME:$IMAGE_TAG
+      # - name: Pull latest image
+      #   run: |
+      #     docker pull $DOCKER_REGISTRY/$IMAGE_NAME:$IMAGE_TAG
 
-      - name: Stop existing container
-        run: |
-          docker stop ci-app || true
+      # - name: Stop existing container
+      #   run: |
+      #     docker stop ci-app || true
 
-      - name: Remove old container
-        run: |
-          docker rm ci-app || true
+      # - name: Remove old container
+      #   run: |
+      #     docker rm ci-app || true
 
       - name: Run new container
         run: |
